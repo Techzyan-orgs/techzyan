@@ -526,8 +526,14 @@ export default function HomePage() {
               </Link>
             </div>
 
+            {[
+              { key: 'live', heading: 'Live Projects', items: demonstrationProjects.filter((p) => p.badge !== 'Demo') },
+              { key: 'demo', heading: 'Demo Projects', items: demonstrationProjects.filter((p) => p.badge === 'Demo') },
+            ].map((group) => (
+            <div key={group.key} className="mb-12 last:mb-0">
+            <h3 className="text-lg sm:text-xl font-display font-bold text-slate-100 mb-6">{group.heading}</h3>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {demonstrationProjects.map((project) => (
+              {group.items.map((project) => (
                 <div
                   key={project.id}
                   className="glass-card rounded-3xl overflow-hidden border border-slate-800 hover:border-brand-cyan/40 transition-all flex flex-col justify-between group"
@@ -643,6 +649,8 @@ export default function HomePage() {
                 </div>
               ))}
             </div>
+            </div>
+            ))}
           </div>
         </section>
 

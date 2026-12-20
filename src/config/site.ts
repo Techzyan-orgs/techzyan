@@ -429,6 +429,111 @@ export const siteConfig = {
           'BroadcastReceiver Sent/Delivered Status Tracking'
         ]
       }
-    }
+    },
+    {
+      id: 'bengal-odyssey',
+      title: 'Bengal Odyssey — Tours & Travels',
+      shortTitle: 'Curated Bengal Tours & Travel Booking',
+      category: 'Travel & Tourism',
+      clientType: 'Tour Operator / Travel Agency',
+      badge: 'Demo',
+      demoUrl: 'https://demo-bengal-odyssey.vercel.app/',
+      hasLiveSite: true,
+      thumbnailImage: 'https://images.unsplash.com/photo-1558431382-27e303142255?auto=format&fit=crop&w=800&q=80',
+      summary: 'A travel portal showcasing curated Bengal tour packages, itineraries, and quick WhatsApp-based trip enquiries.',
+      problemSolved: 'Travel agencies lose leads when package details, pricing and itineraries are scattered across phone calls and chat messages.',
+      engineeredSolution: 'Built a visual tour catalogue with clear itineraries, package highlights, and direct enquiry routing.',
+      keyFeatures: ['Curated Tour Package Catalogue', 'Day-wise Itinerary Breakdown', 'Destination Photo Galleries', 'Direct WhatsApp Trip Enquiry'],
+      mockData: {
+        heroHeadline: 'Discover the Soul of Bengal',
+        heroSubheadline: 'Curated tours from the hills to the Sundarbans.',
+        metrics: [{ label: 'Enquiry Time', value: '< 1 minute' }, { label: 'Mobile Speed', value: 'Sub-second on 4G' }],
+        uiHighlights: ['Package Filter', 'Itinerary Timeline', 'Quick Enquiry Button']
+      }
+    },
+    {
+      id: 'boshonkatha-boutique',
+      title: 'Boshonkatha Boutique',
+      shortTitle: 'Ethnic Fashion Boutique Showcase',
+      category: 'Retail & Fashion Boutique',
+      clientType: 'Fashion Boutique',
+      badge: 'Demo',
+      demoUrl: 'https://demo-boshonkatha-boutique.vercel.app',
+      hasLiveSite: true,
+      thumbnailImage: 'https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=800&q=80',
+      summary: 'An elegant online showcase for sarees and ethnic wear collections with direct order enquiries.',
+      problemSolved: 'Boutiques relying only on social media struggle to present collections in an organised, trustworthy way.',
+      engineeredSolution: 'Designed a collection-first storefront with categories, product highlights, and WhatsApp ordering.',
+      keyFeatures: ['Collection & Category Showcase', 'Product Highlight Cards', 'Direct WhatsApp Ordering', 'Store Location & Contact'],
+      mockData: {
+        heroHeadline: 'Timeless Ethnic Elegance',
+        heroSubheadline: 'Handpicked sarees and ethnic wear collections.',
+        metrics: [{ label: 'Order Friction', value: 'Reduced' }, { label: 'Mobile Speed', value: 'Sub-second on 4G' }],
+        uiHighlights: ['Collection Grid', 'Product Detail View', 'Order Enquiry Button']
+      }
+    },
+    {
+      id: 'tastylicious-cakes',
+      title: 'Tastylicious Cakes',
+      shortTitle: 'Custom Cakes & Bakery Ordering',
+      category: 'Food & Bakery',
+      clientType: 'Home Bakery / Cake Studio',
+      badge: 'Demo',
+      demoUrl: 'https://demo-tastylicious-cakes.vercel.app',
+      hasLiveSite: true,
+      thumbnailImage: 'https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=80',
+      summary: 'A delightful bakery site featuring cake menus, custom celebration orders, and quick WhatsApp booking.',
+      problemSolved: 'Custom cake orders get lost in long chat threads with unclear flavours, sizes and delivery dates.',
+      engineeredSolution: 'Built a menu-driven bakery site with flavour showcases and structured custom order enquiries.',
+      keyFeatures: ['Cake & Dessert Menu Showcase', 'Custom Celebration Cake Enquiries', 'Flavour & Size Highlights', 'Direct WhatsApp Ordering'],
+      mockData: {
+        heroHeadline: 'Freshly Baked Happiness',
+        heroSubheadline: 'Custom cakes for every celebration.',
+        metrics: [{ label: 'Order Time', value: '< 1 minute' }, { label: 'Mobile Speed', value: 'Sub-second on 4G' }],
+        uiHighlights: ['Menu Gallery', 'Custom Order Flow', 'WhatsApp Button']
+      }
+    },
+    {
+      id: 'floresta-restaurant',
+      title: 'Floresta Restaurant',
+      shortTitle: 'Restaurant Website',
+      category: 'Food & Hospitality',
+      clientType: 'Restaurant',
+      badge: 'Live Website',
+      demoUrl: 'https://florestarestaurant.com',
+      hasLiveSite: true,
+      thumbnailImage: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80',
+      summary: 'A live restaurant website presenting the menu, ambience, and easy contact and reservation options.',
+      problemSolved: 'The restaurant needed a professional online presence so diners could find the menu, location and contact details easily.',
+      engineeredSolution: 'Delivered a fast, mobile-first website with menu showcase, gallery, and direct contact routes.',
+      keyFeatures: ['Menu Showcase', 'Ambience Gallery', 'Location & Directions', 'Direct Call & WhatsApp Contact'],
+      mockData: {
+        heroHeadline: 'Floresta Restaurant',
+        heroSubheadline: 'Great food, warm ambience.',
+        metrics: [{ label: 'Status', value: 'Live' }, { label: 'Mobile Speed', value: 'Sub-second on 4G' }],
+        uiHighlights: ['Menu Section', 'Gallery', 'Contact Section']
+      }
+    },
+    {
+      id: 'floresta-guest-house',
+      title: 'Floresta Guest House',
+      shortTitle: 'Guest House Website',
+      category: 'Hospitality & Stays',
+      clientType: 'Guest House',
+      badge: 'Live Website',
+      demoUrl: 'https://www.florestaguesthouse.com',
+      hasLiveSite: true,
+      thumbnailImage: 'https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=800&q=80',
+      summary: 'A live guest house website showcasing rooms, amenities, and direct booking enquiries.',
+      problemSolved: 'The guest house needed to present rooms and amenities clearly and receive bookings directly.',
+      engineeredSolution: 'Delivered a clean, mobile-first website with room showcases, amenities and direct enquiry routes.',
+      keyFeatures: ['Room Showcase', 'Amenities Overview', 'Location & Directions', 'Direct Booking Enquiry'],
+      mockData: {
+        heroHeadline: 'Floresta Guest House',
+        heroSubheadline: 'Comfortable stays, warm hospitality.',
+        metrics: [{ label: 'Status', value: 'Live' }, { label: 'Mobile Speed', value: 'Sub-second on 4G' }],
+        uiHighlights: ['Rooms Gallery', 'Amenities', 'Booking Enquiry']
+      }
+    },
   ] as DemonstrationProject[],
 };
